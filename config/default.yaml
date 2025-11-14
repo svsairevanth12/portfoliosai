@@ -1,0 +1,20 @@
+# Context Engine Default Configuration
+
+# Embedding Model Configuration
+embedding:
+  model_name: "all-MiniLM-L6-v2"  # Lightweight, fast model suitable for CPU/GPU
+
+# Vector Store Configuration
+vector_store:
+  db_path: "./data/vector_db"  # Path where ChromaDB stores embeddings
+  collection_name: "documents"  # Default collection name
+
+# Document Chunking Configuration
+chunking:
+  chunk_size: 512  # Size in tokens for each chunk
+  chunk_overlap: 50  # Overlap between consecutive chunks to preserve context
+
+# Retriever Configuration
+retriever:
+  top_k: 5  # Number of most relevant documents to retrieve
+  max_context_length: 4096  # Maximum total context window for LLM

@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "How do I authenticate with the API?"
+  },
+  {
+    "role": "assistant",
+    "content": "To authenticate with the API, you need to include an Authorization header with a valid JWT token. Use the format: Authorization: Bearer <your_token_here>"
+  },
+  {
+    "role": "user",
+    "content": "Can you explain the GET /api/users endpoint?"
+  },
+  {
+    "role": "assistant",
+    "content": "The GET /api/users endpoint returns a list of all users in the system. It supports optional parameters for pagination (page and limit) and returns a JSON object with user data and total count."
+  }
+]
